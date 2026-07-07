@@ -1,0 +1,5 @@
+# Ignore large datasets
+creditcard.csv
+
+# Ignore Microsoft Word temporary lock files
+~$*
